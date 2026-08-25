@@ -1,16 +1,23 @@
-# React + Vite
+<span id="top"></span>
+<h1 align="center">
+  <img src="https://i.pinimg.com/736x/30/6d/e3/306de3bcec7f0462306ea41f294bdad6.jpg" width="128" />
+  <br> Website cafeteria | FrontEnd
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Currently, two official plugins are available:
+Descrição
+==========
+Foi desenvolvido um website simulando uma cafeteria, utilizando a biblioteca Tailwind CSS do React. O site também conta com responsividade e navegação SPA. 
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+Desenvolvedora
+==========
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Beatryz Caroline dos Santos Rodrigues <br>
 
-## Expanding the Oxlint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+
+Como rodar o Site
+=======
+
+1- Clone o repositório <br>
+2- Rode em seu terminal o comando "npm run dev"
