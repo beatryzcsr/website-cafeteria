@@ -1,0 +1,8 @@
+/* importando o tailwind  */
+@import "tailwindcss";
+
+
+/*definindo o scroll suave entre paginas*/
+html {
+  scroll-behavior: smooth;
+}
